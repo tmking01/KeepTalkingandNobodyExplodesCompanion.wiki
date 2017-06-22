@@ -15,7 +15,13 @@ If has parallel port
 Things we need to track for Simon says:
 Number of strikes
 
+
+
+
+
 First activity will ask for time
+> So if this is the case, I will be required to enter the time before seeing the grid?
+> I like the timer idea, I just think it makes sense to keep it on the home screen so you don't need to reset the entire >app before a new game
 Next activity will ask for all the post clock start questions
 Then the app goes to the button layout screen showing all the potential modules 
 After time runs out, the app resets back to the time screen and all variables and settings are set back to default.
