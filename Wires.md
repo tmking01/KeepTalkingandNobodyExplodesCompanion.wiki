@@ -12,6 +12,9 @@ The User will use the Discrete seek bar to select the number of wires on the bom
 The user will now see up to (6) radio button groups that represent the wire colors that can appear on the bomb. There are no instructions to the user, but it is important that they always enter the wires from the top down. I don't know how much hand holding or instructions we need to provide, but that is very important. It if obvious to note that if they select the wrong number of wires **OR change the seek bar without repopulating the controls** the answer will be incorrect. 
 > In the code I am using the Seekbar current state in the logic structure to determine the number of wires. If a user were to populate the controls while the seek bar was on the number 6, they would be able to change the color for all 6 wires. Let's say they then accidentally slide the seek bar down to "3", but didn't hit the populate controls. They would still think the app would work because they see 6 radio groups, but the logic structure will only be looking at the first 3 due to the seek bar location. This issue is solved once the Seek bar auto updating controls issue is solved.
 
+The user will have to hit a final button once they have changed the color for all of the wires in a top-down order (top-down from the bombs POV). I believe this should always be the case because if the answer was constantly updating as they changed colors they might read the wrong answer out loud or forget they didn't change the color of an important wire.
+
+It would basically be a sanity check for the user. Ok, I am now ready to see the answer - *pushes button*.
 
 ## Code Details
 ***
