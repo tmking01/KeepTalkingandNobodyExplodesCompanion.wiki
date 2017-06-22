@@ -29,7 +29,7 @@ There are no public functions or variables attached at this time. There are some
 In the android manifest - the parent to this activity is the MainActivity (home screen).
 
 For 3 wires logic - it is very striaght forward:
-     if (wireNumberSlider == 3){
+>      if (wireNumberSlider == 3){
             if (RedCounter == 0){
                 TextView lastwiretext = (TextView) findViewById(R.id.LastWire);
                 lastwiretext.setText("Cut the Second Wire!");
