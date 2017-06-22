@@ -4,7 +4,7 @@
 ***
 There are a few design choices that might need to be revisited to adapt to smaller screen sizes. I used an Empty activity so there is no scrolling enabled on the screen. Each layer of controls is separated by a horizontal separator line ensuring that the controls will all be on the screen, however, the controls themselves do not scale and will overlap on small resolutions.
 
-!(https://github.com/tmking01/KeepTalkingandNobodyExplodesCompanion/blob/master/Pictures/Wires%20W-Constraints.png?raw=true)
+![Constraints](https://github.com/tmking01/KeepTalkingandNobodyExplodesCompanion/blob/master/Pictures/Wires%20W-Constraints.png?raw=true)
 
 ## User Experience
 ***
