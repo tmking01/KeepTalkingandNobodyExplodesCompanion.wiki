@@ -1,1 +1,23 @@
-Welcome to the KeepTalkingandNobodyExplodesCompanion wiki!
+I'm making this the scratch pad for the app for the time being.
+
+Basically just somewhere to write down the planned data flow for both of us to see it. 
+Things we can know ahead of time:
+Time
+
+Things we know after the clock starts:
+Serial number even?
+Number of batteries? 
+Lit indicator with CAR?
+Serial number contains vowel?
+Last digit in serial number is even?
+If has parallel port 
+
+Things we need to track for Simon says:
+Number of strikes
+
+First activity will ask for time
+Next activity will ask for all the post clock start questions
+Then the app goes to the button layout screen showing all the potential modules 
+After time runs out, the app resets back to the time screen and all variables and settings are set back to default.
+
+All other modules are standalone and once a module is complete the app should be smart enough to take you back to the button layout screen if there is still time on the clock.  
