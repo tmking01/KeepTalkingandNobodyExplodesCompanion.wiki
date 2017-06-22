@@ -1,0 +1,15 @@
+# Wires
+***
+## Layout and UI
+***
+There are a few design choices that might need to be revisited to adapt to smaller screen sizes. I used an Empty activity so there is no scrolling enabled on the screen. Each layer of controls is separated by a horizontal separator line ensuring that the controls will all be on the screen, however, the controls themselves do not scale and will overlap on small resolutions.
+
+## User Experience
+***
+The User will use the Discrete seek bar to select the number of wires on the bomb. The seeker bar technically always starts at zero, but I have artificially added three to the result as the minimum number of wires is 3. For now, after the user has selected the number of wires, they need to press the "populate controls" button.
+> I have not been able to get the seek bar to update the number of controls without the use of a button. I might need help finding the "on update" or "on change" event handler.
+
+The user will now see up to (6) radio button groups that represent the wire colors that can appear on the bomb. There are no instructions to the user, but it is important that they always enter the wires from the top down. I don't know how much hand holding or instructions we need to provide, but that is very important. It if obvious to note that if they select the wrong number of wires **OR change the seek bar without repopulating the controls** the answer will be incorrect. 
+> In the code I am using the Seekbar current state in the logic structure to determine the number of wires. If a user were to populate the controls while the seek bar was on the number 6, they would be able to change the color for all 6 wires. Let's say they then accidentally slide the seek bar down to "3", but didn't hit the populate controls. They would still think the app would work because they see 6 radio groups, but the logic structure will only be looking at the first 3 due to the seek bar location. This issue is solved once the Seek bar auto updating controls issue is solved.
+
+
