@@ -1,1 +1,1 @@
-![Wires](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwi4qsaLvdDUAhUB1oMKHZlmAbwQjRwIBw&url=http%3A%2F%2Fwww.bombmanual.com%2Fmanual%2F1%2Fhtml%2Findex.html&psig=AFQjCNHv_UPXTleU6sRTwdkJ3Nmaf2jwOQ&ust=1498187383162592)
+![Wires](http://www.bombmanual.com/manual/1/html/img/WireComponent.svg)
