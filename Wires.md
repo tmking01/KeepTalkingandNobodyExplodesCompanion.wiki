@@ -27,3 +27,25 @@ To return to home you can press the back button or there is an arrow in the top 
 There are no public functions or variables attached at this time. There are some that are required.
 
 In the android manifest - the parent to this activity is the MainActivity (home screen).
+
+For 3 wires logic - it is very striaght forward:
+     if (wireNumberSlider == 3){
+            if (RedCounter == 0){
+                TextView lastwiretext = (TextView) findViewById(R.id.LastWire);
+                lastwiretext.setText("Cut the Second Wire!");
+            } else if (WireThreeColor.getText().equals("White")){
+                TextView lastwiretext = (TextView) findViewById(R.id.LastWire);
+                lastwiretext.setText("Cut the Last Wire!");
+            } else if (BlueCounter > 1){
+                TextView lastwiretext = (TextView) findViewById(R.id.LastWire);
+                lastwiretext.setText("Cut the Last Blue Wire!");
+            } else {
+                TextView lastwiretext = (TextView) findViewById(R.id.LastWire);
+                lastwiretext.setText("Cut the Last Wire!");
+            }
+        }
+
+For the 4+ wires logic - I am still trying to figure out a good way to handle **AND** if statements. I know should be &&, I just need to execute it.
+
+
+
