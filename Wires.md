@@ -4,6 +4,8 @@
 ***
 There are a few design choices that might need to be revisited to adapt to smaller screen sizes. I used an Empty activity so there is no scrolling enabled on the screen. Each layer of controls is separated by a horizontal separator line ensuring that the controls will all be on the screen, however, the controls themselves do not scale and will overlap on small resolutions.
 
+!(https://github.com/tmking01/KeepTalkingandNobodyExplodesCompanion/blob/master/Pictures/Wires%20W-Constraints.png?raw=true)
+
 ## User Experience
 ***
 The User will use the Discrete seek bar to select the number of wires on the bomb. The seeker bar technically always starts at zero, but I have artificially added three to the result as the minimum number of wires is 3. For now, after the user has selected the number of wires, they need to press the "populate controls" button.
