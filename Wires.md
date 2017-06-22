@@ -13,3 +13,6 @@ The user will now see up to (6) radio button groups that represent the wire colo
 > In the code I am using the Seekbar current state in the logic structure to determine the number of wires. If a user were to populate the controls while the seek bar was on the number 6, they would be able to change the color for all 6 wires. Let's say they then accidentally slide the seek bar down to "3", but didn't hit the populate controls. They would still think the app would work because they see 6 radio groups, but the logic structure will only be looking at the first 3 due to the seek bar location. This issue is solved once the Seek bar auto updating controls issue is solved.
 
 
+## Code Details
+***
+There are no public functions or variables attached at this time. There are some that are required.
