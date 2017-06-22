@@ -20,6 +20,8 @@ It would basically be a sanity check for the user. Ok, I am now ready to see the
 
 To return to home you can press the back button or there is an arrow in the top left.
 
+![](https://github.com/tmking01/KeepTalkingandNobodyExplodesCompanion/blob/master/Pictures/Wires.png?raw=true)
+
 ## Code Details
 ***
 There are no public functions or variables attached at this time. There are some that are required.
