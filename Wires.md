@@ -16,6 +16,10 @@ The user will have to hit a final button once they have changed the color for al
 
 It would basically be a sanity check for the user. Ok, I am now ready to see the answer - *pushes button*.
 
+To return to home you can press the back button or there is an arrow in the top left.
+
 ## Code Details
 ***
 There are no public functions or variables attached at this time. There are some that are required.
+
+In the android manifest - the parent to this activity is the MainActivity (home screen).
