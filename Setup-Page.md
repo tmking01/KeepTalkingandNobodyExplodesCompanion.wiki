@@ -1,8 +1,7 @@
-Things we know after the clock starts:  
-
-Serial number even?  
-Number of batteries?   
+**Things we know after the clock starts: ** 
+Last digit of the serial number even or odd?    
+Number of batteries on the bomb?     
 Lit indicator with CAR?  
+Lit indicator with FRK?  
 Serial number contains vowel?  
-Last digit in serial number is even?  
-If has parallel port  
+Does the bomb have a parallel port?  
