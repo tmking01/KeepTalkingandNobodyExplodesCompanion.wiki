@@ -1,4 +1,4 @@
-**Things we know after the clock starts: ** 
+**Things we know after the clock starts: **   
 Last digit of the serial number even or odd?    
 Number of batteries on the bomb?     
 Lit indicator with CAR?  
