@@ -5,4 +5,4 @@ This consists of all of the elements from the [Bomb Difusal Manual ](http://www.
 
 The app is composed with a main screen with all of the modules, setup questions, and a link to the bomb manual itself  
 
-![](https://github.com/tmking01/KeepTalkingandNobodyExplodesCompanion/blob/master/Pictures/SetupPageV1.jpg)
+![](https://github.com/tmking01/KeepTalkingandNobodyExplodesCompanion/blob/master/Pictures/HomePageV1.jpg)
