@@ -9,7 +9,7 @@ Is there an indicator lit with CAR?
 Is there an indicator lit with FRK?  
 Does the Serial Number contain a vowel?  
 Does the bomb have a parallel port?
-![](/Pictures/Wires.png)
+![](Pictures/Wires.png)
 
 ## The Screen
 All of the question asked here are yes or no, represented as Toggle buttons  
